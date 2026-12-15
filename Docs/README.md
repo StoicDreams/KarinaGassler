@@ -1,6 +1,6 @@
 # Karina Gassler
 
-[Version: 0.1.44](https://github.com/StoicDreams/KarinaGassler)
+[Version: 0.1.45](https://github.com/StoicDreams/KarinaGassler)
 
 [WebUI](https://github.com/StoicDreams/WebUI)
 

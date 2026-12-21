@@ -104,7 +104,6 @@ header.site-header {
 	position: relative;
 	flex-direction: column;
 	flex-wrap: nowrap;
-	align-items: center;
 	place-items: center;
 	gap: 0;
 	font-size: 1rem;
@@ -238,6 +237,7 @@ webui-site-search::part(panel) {
 }
 
 .visually-hidden {
+	/* biome-ignore lint/complexity/noImportantStyles: hidden text must stay out of the layout whatever else styles it. */
 	position: absolute !important;
 	width: 1px;
 	height: 1px;
@@ -347,6 +347,7 @@ webui-site-search::part(panel) {
 
 .mg-lede {
 	font-style: italic;
+	/* biome-ignore lint/complexity/noImportantStyles: a lede keeps its size inside every section's own paragraph rules. */
 	font-size: 20px !important;
 	line-height: 1.55;
 }

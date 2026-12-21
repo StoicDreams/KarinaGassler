@@ -47,13 +47,13 @@
 		document.write('<link href="' + webuiCdn + 'fonts/eb-garamond.min.css" rel="stylesheet" />');
 		document.write('<link href="' + webuiCdn + 'fonts/montserrat.min.css" rel="stylesheet" />');
 	</script>
-	<link href="css/app.min.css?v=1c8a7c78f3" rel="stylesheet" />
+	<link href="css/app.min.css?v=9a8e66896a" rel="stylesheet" />
 	<script>document.write('<script src="' + webuiCdn + 'webui/loader.min.js"></' + 'script>');</script>
 
 	<!-- Prerendered pages from webapp_post_build prerender. Release builds copy them to the site root. -->
 
 	<!--Web Worker-->
-	<script type="module" src="main.js?v=cea15cbf4f"></script>
+	<script type="module" src="main.js?v=771f1a64e6"></script>
 	<!--End Web Worker-->
 
 	<meta name="theme-color" content="#FAF7F2" />
@@ -89,7 +89,7 @@
 	<link rel="preload" as="script" href="https://cdn.myfi.ws/webui/next-page.min.js" crossorigin="anonymous" />
 	<link rel="preload" as="script" href="https://cdn.myfi.ws/webui/page-footer.min.js" crossorigin="anonymous" />
 	<link rel="preload" as="script" href="https://cdn.myfi.ws/webui/site-search.min.js" crossorigin="anonymous" />
-	<meta name="webui-prerender" content="caca5be304">
+	<meta name="webui-prerender" content="608219d9a6">
 </head>
 
 <body>
@@ -106,7 +106,7 @@
 			<webui-nav routes="/nav.json" data-subscribe="app-nav-routes:setNavRoutes"></webui-nav>
 		</webui-drawer>
 		<header slot="header" class="site-header">
-			<button class="site-menu-button" aria-label="Open navigation menu" data-toggleclass=".nav|open">
+			<button class="site-menu-button" aria-label="Open navigation menu" type="button" data-toggleclass=".nav|open">
 				<webui-icon icon="hamburger"></webui-icon>
 			</button>
 			<a class="site-logo" href="/" aria-label="Maison Gassler home">
